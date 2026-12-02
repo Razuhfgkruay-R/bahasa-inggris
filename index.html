@@ -1,0 +1,2559 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Latihan Soal PSAS Bahasa Inggris Kelas XII - PG</title>
+  <style>
+    :root {
+      --bg-base: #e0e5ec;
+      --bg-surface: #e0e5ec;
+      --text-primary: #2d3748;
+      --text-secondary: #5a677d;
+      --accent: #3b6ef6;
+      --success: #16a34a;
+      --danger: #dc2626;
+      --warning: #d97706;
+      --heart: #e11d48;
+      --shadow-light: #ffffff;
+      --shadow-dark: #a3b1c6;
+      --neu-out: 8px 8px 16px var(--shadow-dark), -8px -8px 16px var(--shadow-light);
+      --neu-out-sm: 4px 4px 8px var(--shadow-dark), -4px -4px 8px var(--shadow-light);
+      --neu-in: inset 5px 5px 10px var(--shadow-dark), inset -5px -5px 10px var(--shadow-light);
+      --neu-in-sm: inset 3px 3px 6px var(--shadow-dark), inset -3px -3px 6px var(--shadow-light);
+      --radius-lg: 22px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+      -webkit-tap-highlight-color: transparent;
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      user-select: none;
+      -webkit-touch-callout: none;
+    }
+
+    img {
+      -webkit-user-drag: none;
+      user-drag: none;
+      pointer-events: none;
+    }
+
+    @media print {
+      body {
+        display: none !important;
+      }
+    }
+
+    body {
+      background-color: var(--bg-base);
+      color: var(--text-primary);
+      min-height: 100vh;
+      padding: 20px 16px 48px;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    /* Header */
+    .header {
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out);
+      border-radius: var(--radius-lg);
+      padding: 18px 24px;
+      margin-bottom: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 13px;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .brand-text h1 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      letter-spacing: -0.01em;
+      line-height: 1.3;
+    }
+
+    .brand-text p {
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    /* Neumorphic Buttons */
+    .neu-btn {
+      border: none;
+      outline: none;
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      box-shadow: var(--neu-out-sm);
+      border-radius: var(--radius-sm);
+      padding: 10px 14px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      transition: all 0.18s ease;
+    }
+
+    .neu-btn:hover {
+      color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    .neu-btn:active,
+    .neu-btn.active {
+      box-shadow: var(--neu-in-sm);
+      transform: translateY(0);
+      color: var(--accent);
+    }
+
+    .neu-btn.primary {
+      color: var(--accent);
+    }
+
+    .neu-btn.success {
+      color: var(--success);
+    }
+
+    .neu-btn.danger {
+      color: var(--danger);
+    }
+
+    .neu-btn:disabled {
+      opacity: 0.42;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    /* Mobile Quick Bar */
+    .mobile-toolbar {
+      display: none;
+    }
+
+    /* Layout Grid */
+    .main-grid {
+      display: grid;
+      grid-template-columns: 1fr 310px;
+      gap: 24px;
+      align-items: start;
+    }
+
+    /* Question Card */
+    .card {
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+    }
+
+    .question-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid rgba(163, 177, 198, 0.35);
+    }
+
+    .badge {
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-in-sm);
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .topic-tag {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      padding: 6px 12px;
+      border-radius: 999px;
+      box-shadow: var(--neu-out-sm);
+    }
+
+    /* Reading Passage Box */
+    .passage-box {
+      display: none;
+      margin-bottom: 18px;
+      padding: 16px 18px;
+      border-radius: var(--radius-md);
+      background: var(--bg-surface);
+      box-shadow: var(--neu-in-sm);
+      border-left: 3.5px solid var(--accent);
+    }
+
+    .passage-box.visible {
+      display: block;
+    }
+
+    .passage-header {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      margin-bottom: 8px;
+    }
+
+    .passage-body {
+      font-size: 0.92rem;
+      font-weight: 400;
+      color: var(--text-primary);
+      line-height: 1.7;
+      text-align: justify;
+    }
+
+    .passage-body p + p {
+      margin-top: 9px;
+    }
+
+    .question-text {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 22px;
+      line-height: 1.7;
+    }
+
+    .statement-list {
+      margin-top: 12px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      box-shadow: var(--neu-in-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 0.94rem;
+      font-weight: 500;
+      color: var(--text-primary);
+    }
+
+    .statement-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .statement-roman {
+      font-weight: 700;
+      color: var(--accent);
+      min-width: 26px;
+      flex-shrink: 0;
+    }
+
+    /* Options List */
+    .options-list {
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+      margin-bottom: 24px;
+    }
+
+    .option-item {
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out-sm);
+      border-radius: var(--radius-md);
+      padding: 13px 16px;
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      border: 2px solid transparent;
+      text-align: left;
+      width: 100%;
+    }
+
+    .option-item:hover:not(.locked) {
+      transform: translateX(3px);
+      color: var(--accent);
+    }
+
+    .option-item.selected {
+      box-shadow: var(--neu-in);
+      border-color: rgba(59, 110, 246, 0.45);
+      color: var(--accent);
+    }
+
+    .option-item.correct {
+      box-shadow: var(--neu-in);
+      border-color: rgba(22, 163, 74, 0.55);
+      color: var(--success);
+    }
+
+    .option-item.wrong {
+      box-shadow: var(--neu-in);
+      border-color: rgba(220, 38, 38, 0.55);
+      color: var(--danger);
+    }
+
+    .option-letter {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.88rem;
+      flex-shrink: 0;
+    }
+
+    .option-item.selected .option-letter,
+    .option-item.correct .option-letter,
+    .option-item.wrong .option-letter {
+      box-shadow: var(--neu-in-sm);
+    }
+
+    .option-label {
+      font-size: 0.95rem;
+      font-weight: 500;
+      flex: 1;
+      word-break: break-word;
+    }
+
+    .option-status-icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    /* Ready-to-Submit Banner inside Question Card */
+    .finish-prompt {
+      display: none;
+      margin-bottom: 20px;
+      padding: 16px 18px;
+      border-radius: var(--radius-md);
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out-sm);
+      border: 1.5px solid rgba(22, 163, 74, 0.4);
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .finish-prompt.visible {
+      display: flex;
+      animation: fadeIn 0.25s ease;
+    }
+
+    .finish-prompt-text {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    /* Explanation Box */
+    .explanation-box {
+      display: none;
+      margin-top: 8px;
+      margin-bottom: 22px;
+      padding: 18px;
+      border-radius: var(--radius-md);
+      background: var(--bg-surface);
+      box-shadow: var(--neu-in);
+    }
+
+    .explanation-box.visible {
+      display: block;
+      animation: fadeIn 0.25s ease;
+    }
+
+    .explanation-header {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    .formula-pill {
+      display: inline-block;
+      padding: 6px 12px;
+      margin-bottom: 10px;
+      border-radius: 8px;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out-sm);
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .explanation-steps {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      line-height: 1.65;
+    }
+
+    /* Card Footer Nav */
+    .card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(163, 177, 198, 0.35);
+    }
+
+    /* Sidebar */
+    .sidebar {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .stats-box {
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+    }
+
+    .stats-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .stats-title-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .drawer-close-mobile {
+      display: none;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 12px;
+      border-radius: 999px;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-in-sm);
+      overflow: hidden;
+      margin-bottom: 10px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #3b6ef6, #60a5fa);
+      border-radius: 999px;
+      transition: width 0.3s ease;
+    }
+
+    .stats-summary {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+
+    .nav-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .nav-num {
+      height: 38px;
+      border: none;
+      border-radius: 10px;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out-sm);
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .nav-num:hover {
+      color: var(--accent);
+    }
+
+    .nav-num.current {
+      box-shadow: var(--neu-in-sm);
+      color: var(--accent);
+      border: 1.5px solid rgba(59, 110, 246, 0.5);
+    }
+
+    .nav-num.answered {
+      color: var(--accent);
+      background: #dce4f2;
+    }
+
+    .nav-num.graded-correct {
+      color: var(--success);
+      box-shadow: var(--neu-in-sm);
+    }
+
+    .nav-num.graded-wrong {
+      color: var(--danger);
+      box-shadow: var(--neu-in-sm);
+    }
+
+    /* Dedicated Result Screen (Lihat Nilai) */
+    .result-screen {
+      display: none;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out);
+      border-radius: var(--radius-lg);
+      padding: 32px 24px;
+      margin-bottom: 24px;
+      text-align: center;
+    }
+
+    .result-screen.visible {
+      display: block;
+      animation: fadeIn 0.3s ease;
+    }
+
+    .score-circle {
+      width: 132px;
+      height: 132px;
+      margin: 0 auto 16px;
+      border-radius: 50%;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-in);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .score-value {
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: var(--accent);
+      line-height: 1.1;
+    }
+
+    .score-sub {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+      text-transform: uppercase;
+      margin-top: 2px;
+    }
+
+    .grade-predicate {
+      display: inline-block;
+      padding: 6px 16px;
+      border-radius: 999px;
+      box-shadow: var(--neu-out-sm);
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    .result-stats-row {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin: 18px 0 24px;
+    }
+
+    .stat-chip {
+      padding: 10px 18px;
+      border-radius: 14px;
+      box-shadow: var(--neu-out-sm);
+      font-size: 0.88rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .result-actions {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    /* Welcome & Donation Popup Modal */
+    .popup-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(224, 229, 236, 0.82);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      z-index: 9999;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.25s ease, visibility 0.25s ease;
+    }
+
+    .popup-overlay.open {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .popup-card {
+      width: 100%;
+      max-width: 390px;
+      background: var(--bg-surface);
+      box-shadow: 12px 12px 24px var(--shadow-dark), -12px -12px 24px var(--shadow-light);
+      border-radius: 26px;
+      padding: 26px 22px;
+      text-align: center;
+      position: relative;
+      transform: scale(0.95);
+      transition: transform 0.25s ease;
+    }
+
+    .popup-overlay.open .popup-card {
+      transform: scale(1);
+    }
+
+    .popup-close-btn {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      width: 36px;
+      height: 36px;
+      border-radius: 12px;
+      border: none;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out-sm);
+      color: var(--text-secondary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .popup-close-btn:hover {
+      color: var(--danger);
+    }
+
+    .popup-close-btn:active {
+      box-shadow: var(--neu-in-sm);
+    }
+
+    .popup-badge-love {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-in-sm);
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 14px;
+      margin-top: 10px;
+    }
+
+    .popup-badge-love svg {
+      color: var(--heart);
+      flex-shrink: 0;
+    }
+
+    .popup-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+
+    .popup-subtitle {
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+      margin-bottom: 16px;
+    }
+
+    .qr-frame {
+      width: 210px;
+      height: 210px;
+      margin: 0 auto 18px;
+      padding: 12px;
+      border-radius: 20px;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-in);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .qr-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 12px;
+      display: block;
+    }
+
+    .qr-fallback {
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      color: var(--text-secondary);
+      font-size: 0.76rem;
+      font-weight: 600;
+      padding: 10px;
+    }
+
+    .popup-action-btn {
+      width: 100%;
+      justify-content: center;
+      padding: 12px 18px;
+      font-size: 0.92rem;
+      color: var(--accent);
+      border-radius: 14px;
+    }
+
+    /* Security Guard Overlay (Anti-Inspect) */
+    .security-shield {
+      position: fixed;
+      inset: 0;
+      z-index: 99999;
+      background: var(--bg-base);
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      text-align: center;
+    }
+
+    .security-shield.active {
+      display: flex;
+    }
+
+    .security-box {
+      max-width: 380px;
+      padding: 28px 24px;
+      border-radius: 24px;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out);
+    }
+
+    sup {
+      font-size: 0.72em;
+      line-height: 0;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* =========================================================
+       MOBILE RESPONSIVE & THUMB-FRIENDLY ERGONOMICS (< 900px)
+       ========================================================= */
+    @media (max-width: 900px) {
+      body {
+        padding: 14px 12px 96px;
+      }
+
+      .header {
+        padding: 14px 16px;
+        border-radius: 18px;
+        margin-bottom: 14px;
+      }
+
+      .brand-icon {
+        width: 40px;
+        height: 40px;
+      }
+
+      .brand-text h1 {
+        font-size: 1.02rem;
+      }
+
+      .brand-text p {
+        font-size: 0.75rem;
+      }
+
+      .header-actions {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8px;
+      }
+
+      .header-actions .neu-btn {
+        padding: 9px 8px;
+        font-size: 0.76rem;
+        gap: 5px;
+      }
+
+      .mobile-toolbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        background: var(--bg-surface);
+        box-shadow: var(--neu-out-sm);
+        border-radius: 16px;
+        padding: 10px 14px;
+        margin-bottom: 14px;
+      }
+
+      .mobile-progress-info {
+        flex: 1;
+      }
+
+      .mobile-progress-top {
+        display: flex;
+        justify-content: space-between;
+        font-size: 0.76rem;
+        font-weight: 700;
+        color: var(--text-secondary);
+        margin-bottom: 5px;
+      }
+
+      .mobile-progress-bar {
+        height: 8px;
+        border-radius: 999px;
+        background: var(--bg-surface);
+        box-shadow: var(--neu-in-sm);
+        overflow: hidden;
+      }
+
+      .mobile-progress-bar-fill {
+        height: 100%;
+        width: 0%;
+        background: linear-gradient(90deg, #3b6ef6, #60a5fa);
+        border-radius: 999px;
+        transition: width 0.3s ease;
+      }
+
+      .main-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      .card {
+        padding: 18px 16px;
+        border-radius: 18px;
+        box-shadow: 6px 6px 12px var(--shadow-dark), -6px -6px 12px var(--shadow-light);
+      }
+
+      .passage-body {
+        font-size: 0.87rem;
+      }
+
+      .question-text {
+        font-size: 0.98rem;
+        line-height: 1.65;
+        margin-bottom: 18px;
+      }
+
+      .statement-list {
+        font-size: 0.88rem;
+        padding: 12px 13px;
+      }
+
+      .options-list {
+        gap: 11px;
+        margin-bottom: 16px;
+      }
+
+      .option-item {
+        padding: 12px 13px;
+        gap: 11px;
+        border-radius: 13px;
+      }
+
+      .option-item:hover:not(.locked) {
+        transform: none;
+      }
+
+      .option-letter {
+        width: 30px;
+        height: 30px;
+        font-size: 0.82rem;
+        border-radius: 9px;
+      }
+
+      .option-label {
+        font-size: 0.9rem;
+      }
+
+      .card-footer {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 900;
+        background: rgba(224, 229, 236, 0.94);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        padding: 12px 14px calc(12px + env(safe-area-inset-bottom));
+        border-top: 1px solid rgba(163, 177, 198, 0.45);
+        box-shadow: 0 -4px 16px rgba(163, 177, 198, 0.35);
+        display: grid;
+        grid-template-columns: 1fr 1.1fr 1.15fr;
+        gap: 8px;
+      }
+
+      .card-footer .neu-btn {
+        padding: 11px 8px;
+        font-size: 0.8rem;
+        border-radius: 12px;
+      }
+
+      .sidebar {
+        position: fixed;
+        inset: 0;
+        z-index: 9500;
+        background: rgba(224, 229, 236, 0.85);
+        backdrop-filter: blur(6px);
+        -webkit-backdrop-filter: blur(6px);
+        padding: 16px;
+        justify-content: flex-end;
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity 0.22s ease, visibility 0.22s ease;
+      }
+
+      .sidebar.mobile-open {
+        opacity: 1;
+        visibility: visible;
+      }
+
+      .sidebar .stats-box:first-child {
+        display: none;
+      }
+
+      .sidebar .stats-box:last-child {
+        max-height: 75vh;
+        overflow-y: auto;
+        border-radius: 24px;
+        padding: 20px 16px;
+      }
+
+      .drawer-close-mobile {
+        display: inline-flex;
+        padding: 6px 10px;
+        font-size: 0.78rem;
+      }
+
+      .nav-grid {
+        grid-template-columns: repeat(6, 1fr);
+        gap: 8px;
+      }
+
+      .nav-num {
+        height: 40px;
+        font-size: 0.84rem;
+      }
+    }
+  </style>
+</head>
+<body oncontextmenu="return false;" onselectstart="return false;" ondragstart="return false;">
+  <!-- Security Guard Overlay -->
+  <div class="security-shield" id="securityShield">
+    <div class="security-box">
+      <div class="brand-icon" style="margin: 0 auto 14px; color: var(--danger);">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+          <line x1="12" y1="8" x2="12" y2="12"></line>
+          <line x1="12" y1="16" x2="12.01" y2="16"></line>
+        </svg>
+      </div>
+      <h2 style="font-size: 1.1rem; margin-bottom: 6px;">Akses Inspeksi Dibatasi</h2>
+      <p style="font-size: 0.85rem; color: var(--text-secondary);">
+        Halaman ini dilindungi oleh sistem keamanan Razuhfgkruay. Tutup panel inspeksi untuk melanjutkan latihan.
+      </p>
+    </div>
+  </div>
+
+  <!-- Pop-up Sambutan & QR Donasi -->
+  <div class="popup-overlay" id="welcomePopup" role="dialog" aria-modal="true" aria-labelledby="popupHeading">
+    <div class="popup-card">
+      <button type="button" class="popup-close-btn" id="btnClosePopup" aria-label="Tutup pop-up">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="popup-badge-love">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+        </svg>
+        <span>Dibuat dengan cinta oleh Razuhfgkruay</span>
+      </div>
+
+      <h2 class="popup-title" id="popupHeading">Dukung Razuhfgkruay</h2>
+      <p class="popup-subtitle">Pindai kode QR di bawah ini jika ingin memberikan sepiring Indomie.</p>
+
+      <div class="qr-frame">
+        <img
+          src="qr-qris.jpeg"
+          alt="QR Code Donasi Razuhfgkruay"
+          draggable="false"
+          onerror="this.style.display='none'; document.getElementById('qrFallbackBox').style.display='flex';"
+        />
+        <div class="qr-fallback" id="qrFallbackBox">
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+            <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+            <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+            <path d="M14 14h3v3h-3z"></path>
+            <path d="M20 14v3h-3"></path>
+            <path d="M14 20h3"></path>
+            <path d="M20 20h.01"></path>
+          </svg>
+          <span>Letakkan file <strong>qr-qris.jpeg</strong> di folder yang sama</span>
+        </div>
+      </div>
+
+      <button type="button" class="neu-btn popup-action-btn" id="btnStartQuiz">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+        <span>Mulai Latihan Soal</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="container" id="appRoot">
+    <!-- Header -->
+    <header class="header">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+            <line x1="9" y1="7" x2="16" y2="7"></line>
+            <line x1="9" y1="11" x2="14" y2="11"></line>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1>Latihan PSAS Bahasa Inggris XII</h1>
+          <p>45 Soal Terkelompok &amp; Opsi Acak &bull; Reading, Reported Speech, Grammar &amp; Imperatives</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <button type="button" class="neu-btn" id="btnOpenDonate" title="Buka QR Donasi & Kredit">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+            <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+            <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+            <path d="M14 14h3v3h-3z"></path>
+            <path d="M20 14v6h-6"></path>
+          </svg>
+          <span>QR Donasi</span>
+        </button>
+
+        <button type="button" class="neu-btn" id="btnToggleStudy" title="Tampilkan atau sembunyikan kunci & pembahasan">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+          </svg>
+          <span id="studyBtnLabel">Pembahasan</span>
+        </button>
+
+        <button type="button" class="neu-btn success" id="btnHeaderGrade">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+          <span id="headerGradeLabel">Lihat Nilai</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Mobile Quick Toolbar -->
+    <div class="mobile-toolbar" id="mobileToolbar">
+      <div class="mobile-progress-info">
+        <div class="mobile-progress-top">
+          <span id="mobileAnsweredLabel">0 / 45 Terjawab</span>
+          <span id="mobilePercentLabel">0%</span>
+        </div>
+        <div class="mobile-progress-bar">
+          <div class="mobile-progress-bar-fill" id="mobileProgressFill"></div>
+        </div>
+      </div>
+      <button type="button" class="neu-btn primary" id="btnOpenNavDrawer">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="3" width="7" height="7"></rect>
+          <rect x="14" y="3" width="7" height="7"></rect>
+          <rect x="14" y="14" width="7" height="7"></rect>
+          <rect x="3" y="14" width="7" height="7"></rect>
+        </svg>
+        <span>Nomor</span>
+      </button>
+    </div>
+
+    <!-- Dedicated Result Screen (Lihat Nilai) -->
+    <section class="result-screen" id="resultScreen">
+      <div class="score-circle">
+        <span class="score-value" id="scoreValue">0</span>
+        <span class="score-sub">Nilai Akhir</span>
+      </div>
+      <div class="grade-predicate" id="gradePredicate">Evaluasi Selesai</div>
+      <h2 style="font-size: 1.2rem; margin-bottom: 6px;">Rekap Hasil Latihan Soal</h2>
+      <p style="font-size: 0.88rem; color: var(--text-secondary); max-width: 480px; margin: 0 auto;">
+        Kamu telah menyelesaikan sesi latihan. Gunakan tombol di bawah untuk meninjau kunci jawaban beserta pembahasan setiap soal, atau ulangi latihan dengan urutan kelompok soal dan pilihan acak baru.
+      </p>
+
+      <div class="result-stats-row">
+        <div class="stat-chip" style="color: var(--success);">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          <span id="correctCount">0 Benar</span>
+        </div>
+        <div class="stat-chip" style="color: var(--danger);">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          <span id="wrongCount">0 Salah</span>
+        </div>
+        <div class="stat-chip" style="color: var(--warning);">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+          <span id="emptyCount">0 Kosong</span>
+        </div>
+      </div>
+
+      <div class="result-actions">
+        <button type="button" class="neu-btn primary" id="btnReviewAnswers">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+          </svg>
+          <span>Tinjau Jawaban &amp; Pembahasan</span>
+        </button>
+
+        <button type="button" class="neu-btn danger" id="btnResetFromResult">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="1 4 1 10 7 10"></polyline>
+            <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path>
+          </svg>
+          <span>Ulangi &amp; Acak Soal</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Main Quiz Content -->
+    <main class="main-grid" id="quizMainGrid">
+      <!-- Question Container -->
+      <section class="card">
+        <div class="question-meta">
+          <span class="badge" id="questionBadge">Soal 1 dari 45</span>
+          <span class="topic-tag" id="questionTopic">Narrative Text</span>
+        </div>
+
+        <!-- Reading Passage Box (Automatically shown for reading comprehension clusters) -->
+        <div class="passage-box" id="passageBox">
+          <div class="passage-header" id="passageHeader">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="16" y1="13" x2="8" y2="13"></line>
+              <line x1="16" y1="17" x2="8" y2="17"></line>
+            </svg>
+            <span id="passageTitle">Reading Passage</span>
+          </div>
+          <div class="passage-body" id="passageBody"></div>
+        </div>
+
+        <div class="question-text" id="questionText"></div>
+
+        <div class="options-list" id="optionsList"></div>
+
+        <!-- Banner otomatis muncul ketika semua soal terjawab / di soal terakhir -->
+        <div class="finish-prompt" id="finishPrompt">
+          <div class="finish-prompt-text" id="finishPromptText">
+            Semua soal telah dijawab. Siap melihat nilai akhir?
+          </div>
+          <button type="button" class="neu-btn success" id="btnPromptSeeScore">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <span>Lihat Nilai Sekarang</span>
+          </button>
+        </div>
+
+        <div class="explanation-box" id="explanationBox">
+          <div class="explanation-header">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="16" x2="12" y2="12"></line>
+              <line x1="12" y1="8" x2="12.01" y2="8"></line>
+            </svg>
+            <span>Konsep Kunci &amp; Pembahasan</span>
+          </div>
+          <div class="formula-pill" id="formulaText"></div>
+          <div class="explanation-steps" id="explanationSteps"></div>
+        </div>
+
+        <div class="card-footer">
+          <button type="button" class="neu-btn" id="btnPrev">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+            <span>Sebelumnya</span>
+          </button>
+
+          <button type="button" class="neu-btn primary" id="btnCheckSingle">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+              <circle cx="12" cy="12" r="3"></circle>
+            </svg>
+            <span>Kunci &amp; Bahas</span>
+          </button>
+
+          <button type="button" class="neu-btn" id="btnNext">
+            <span id="btnNextLabel">Selanjutnya</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+        </div>
+      </section>
+
+      <!-- Sidebar Navigator (Drawer on Mobile) -->
+      <aside class="sidebar" id="sidebarDrawer">
+        <div class="stats-box">
+          <div class="stats-title">
+            <div class="stats-title-left">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="20" x2="18" y2="10"></line>
+                <line x1="12" y1="20" x2="12" y2="4"></line>
+                <line x1="6" y1="20" x2="6" y2="14"></line>
+              </svg>
+              <span>Progres Pengerjaan</span>
+            </div>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+          <div class="stats-summary">
+            <span id="answeredLabel">0 / 45 Terjawab</span>
+            <span id="percentLabel">0%</span>
+          </div>
+        </div>
+
+        <div class="stats-box">
+          <div class="stats-title">
+            <div class="stats-title-left">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7"></rect>
+                <rect x="14" y="3" width="7" height="7"></rect>
+                <rect x="14" y="14" width="7" height="7"></rect>
+                <rect x="3" y="14" width="7" height="7"></rect>
+              </svg>
+              <span>Navigasi Nomor Soal</span>
+            </div>
+            <button type="button" class="neu-btn danger drawer-close-mobile" id="btnCloseNavDrawer">
+              <span>Tutup</span>
+            </button>
+          </div>
+          <div class="nav-grid" id="navGrid"></div>
+          <div style="margin-top: 16px; display: flex; gap: 10px;">
+            <button type="button" class="neu-btn success" id="btnDrawerSeeScore" style="flex: 1;">
+              <span>Lihat Nilai</span>
+            </button>
+            <button type="button" class="neu-btn danger" id="btnDrawerReset" style="flex: 1;">
+              <span>Acak Ulang</span>
+            </button>
+          </div>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      "use strict";
+
+      /* =========================================================
+         ANTI-COPY, ANTI-INSPECT & ANTI-DOWNLOAD PROTECTION
+         ========================================================= */
+      document.addEventListener("contextmenu", function (e) {
+        e.preventDefault();
+      });
+
+      ["copy", "cut", "paste", "dragstart", "selectstart"].forEach(function (evt) {
+        document.addEventListener(evt, function (e) {
+          e.preventDefault();
+        });
+      });
+
+      document.addEventListener("keydown", function (e) {
+        const key = (e.key || "").toUpperCase();
+        const ctrlOrMeta = e.ctrlKey || e.metaKey;
+
+        if (
+          e.key === "F12" ||
+          (ctrlOrMeta && e.shiftKey && (key === "I" || key === "J" || key === "C" || key === "K")) ||
+          (ctrlOrMeta && (key === "U" || key === "S" || key === "P" || key === "C" || key === "A" || key === "X"))
+        ) {
+          e.preventDefault();
+          e.stopPropagation();
+          return false;
+        }
+      }, true);
+
+      const shieldEl = document.getElementById("securityShield");
+      function detectDevTools() {
+        const isDesktop = window.innerWidth > 900 && !("ontouchstart" in window);
+        if (!isDesktop) return;
+        const widthDiff = window.outerWidth - window.innerWidth > 170;
+        const heightDiff = window.outerHeight - window.innerHeight > 170;
+        if (widthDiff || heightDiff) {
+          shieldEl.classList.add("active");
+        } else {
+          shieldEl.classList.remove("active");
+        }
+      }
+      window.addEventListener("resize", detectDevTools);
+      setInterval(detectDevTools, 1200);
+
+      /* =========================================================
+         TEKS BACAAN TERKELOMPOK (PASSAGES)
+         ========================================================= */
+      const passages = {
+        text1: {
+          title: "Reading Passage — Ki Hajar & The Sacred Loom (4 Soal)",
+          html: "<p>Once upon a time, in a remote village near the foot of Mount Wayang, lived an old weaver named Ki Hajar. He possessed a sacred wooden loom that could weave threads glowing like starlight. The village prospered because traders bought the radiant fabrics for a high price. However, Ki Hajar made a strict rule: never weave after midnight, as the starlight belonged to the heavens, not to human greed.</p><p>As years passed, Ki Hajar grew old and handed the loom to his youngest son, Joko. Joko was ambitious and wanted to build a grand palace for himself. Blinded by wealth, Joko broke the sacred rule and wove cloth all night long. At the stroke of 3 AM, the glowing threads turned pitch black, the loom shattered into dust, and a thick fog swallowed Joko’s newly built workshop, leaving behind only a barren stone.</p>"
+        },
+        text2: {
+          title: "Reading Passage — Arka's Dream of Astronomy (5 Soal)",
+          html: "<p>Long ago, there was a boy named Arka who lived in a remote village. Every night, he watched the stars and dreamed of becoming an astronomer. Unfortunately, his family was poor, and the village had no school that taught science.</p><p>One day, a traveling scientist visited the village. Arka gathered his courage and asked the scientist several questions about the universe. The scientist was impressed by his curiosity and gave him an old astronomy book.</p><p>Arka studied the book every night. Sometimes, he did not understand the difficult explanations, but he never stopped learning. Years later, he received a scholarship to study astronomy in the city.</p><p>Before leaving, Arka promised his mother that he would return one day to build a learning center for children in his village.</p>"
+        },
+        text3: {
+          title: "Reading Passage — The Importance of Learning English in the Digital Era (4 Soal)",
+          html: "<p><strong>The Importance of Learning English in the Digital Era</strong></p><p>English has become one of the most widely used languages in international communication. In the digital era, learning English is increasingly important because people can access information, education, and professional opportunities from different countries.</p><p>First, English allows students to explore a wider range of academic resources. Many scientific articles, educational websites, and international courses are available in English. Students who understand the language can access these resources more independently.</p><p>Second, English can improve future career opportunities. Many companies cooperate with international partners and require employees to communicate in English. Therefore, English proficiency can become an important advantage in the workplace.</p><p>Some people argue that learning English may reduce the importance of local languages. However, learning an international language does not mean abandoning one’s mother tongue. People can maintain their cultural identity while developing additional language skills. For these reasons, English should be considered an important subject in modern education.</p>"
+        },
+        text4: {
+          title: "Reading Passage — Memories of Sinta (5 Soal)",
+          html: "<p>When I was in junior high school, I had a best friend named Sinta. She was the funniest person I had ever met! We did everything together: eating in the canteen, studying for exams, and even sharing secrets. I used to think that nobody could ever replace her. Maybe it was just because I was young and had not met many people yet.</p><p>Sinta was not perfect, though. She was often late and sometimes forgot her promises. Still, she was always the first person who helped me when I was in trouble. She was truly generous, honestly the most loyal friend ever!</p><p>After graduation, we went to different high schools and slowly lost contact. Even now, my first best friend remains the most special one in my life. I know I have new friends today, but none of them feels exactly the same. Wherever you are, Sinta, thank you for being part of my childhood.</p>"
+        }
+      };
+
+      /* =========================================================
+         BANK SOAL TERKELOMPOK (k = kunci terenkripsi: (idx + 7) * 3)
+         Setiap objek group mempertahankan keterkaitan soal dalam 1 rentang nomor
+         ========================================================= */
+      const encodeKey = (idx) => (idx + 7) * 3;
+      const decodeKey = (code) => Math.round(code / 3) - 7;
+
+      const questionGroups = [
+        // KELOMPOK 1: Text 1 (4 Soal berurutan dalam satu rentang nomor)
+        {
+          groupId: "text-1",
+          shuffleWithin: false,
+          items: [
+            {
+              topic: "Narrative Text (Text 1)",
+              passageKey: "text1",
+              q: "Based on the text, what is the underlying irony of Joko’s action?",
+              options: [
+                "He wanted to build a palace, but he lost his workshop and ended up with nothing.",
+                "He obeyed his father’s rule, yet the loom still shattered into dust.",
+                "He sold the fabric to traders, but the villagers became poorer than before.",
+                "He tried to honor the heavens, but the starlight turned into a fog.",
+                "He became a rich weaver, but he forgot how to use the sacred loom."
+              ],
+              k: encodeKey(0),
+              formula: "Comprehension & Irony in Narrative Text",
+              steps: "Ironi terjadi ketika hasil akhir berbanding terbalik dengan tujuan awal. Joko menenun melewati tengah malam demi kekayaan untuk membangun istana megah (<i>grand palace</i>), tetapi tindakannya justru menghancurkan alat tenun serta bengkel kerjanya (<i>workshop</i>) hingga tidak menyisakan apa pun."
+            },
+            {
+              topic: "Narrative Text (Text 1)",
+              passageKey: "text1",
+              q: "Which of the following best describes Joko’s character flaw that drives the complication of the story?",
+              options: [
+                "Ignorance of how the wooden loom operates.",
+                "Naivety toward the deceitful village traders.",
+                "Hubris and unchecked ambition overriding wisdom.",
+                "Cowardice in facing the midnight darkness.",
+                "Laziness in finishing the sacred fabrics on time."
+              ],
+              k: encodeKey(2),
+              formula: "Character Analysis — Complication Driver",
+              steps: "Konflik utama (<i>complication</i>) dalam cerita dipicu oleh keangkuhan (<i>hubris</i>) dan ambisi Joko yang tidak terkendali (<i>unchecked ambition</i>) karena dibutakan harta, sehingga ia mengabaikan aturan bijak ayahnya."
+            },
+            {
+              topic: "Narrative Text (Text 1)",
+              passageKey: "text1",
+              q: "What can be inferred about the symbolic meaning of the “sacred wooden loom”?",
+              options: [
+                "It represents the limit of human exploitation of nature and natural balance.",
+                "It acts as a magical tool designed to punish hardworking children.",
+                "It symbolizes the technological advancement of Mount Wayang villagers.",
+                "It shows that ancient artifacts require regular oiling and maintenance.",
+                "It proves that starlight can only be captured by old weavers."
+              ],
+              k: encodeKey(0),
+              formula: "Inference & Symbolism in Narrative Text",
+              steps: "Larangan menenun setelah tengah malam dengan alasan cahaya bintang milik langit bukan milik keserakahan manusia menyimbolkan batas eksploitasi manusia terhadap alam demi menjaga keseimbangan alam."
+            },
+            {
+              topic: "Narrative Text (Text 1)",
+              passageKey: "text1",
+              q: "What is the most likely moral message the author intends to convey through the narrative?",
+              options: [
+                "Working overtime is always harmful to physical health.",
+                "Uncontrolled greed destroys the very source of one’s blessings.",
+                "Children should never inherit property from their parents.",
+                "Natural stone is more valuable than glowing starlight.",
+                "Rules are meant to be broken once a person becomes ambitious."
+              ],
+              k: encodeKey(1),
+              formula: "Moral Value / Theme of Narrative Text",
+              steps: "Pesan moral yang disampaikan penulis adalah keserakahan yang tidak terkendali (<i>uncontrolled greed</i>) pada akhirnya akan menghancurkan sumber rezeki dan keberkahan itu sendiri."
+            }
+          ]
+        },
+
+        // KELOMPOK 2: Text 2 (5 Soal berurutan dalam satu rentang nomor)
+        {
+          groupId: "text-2",
+          shuffleWithin: false,
+          items: [
+            {
+              topic: "Inspirational Narrative (Text 2)",
+              passageKey: "text2",
+              q: "What is the most significant factor that helps Arka achieve his dream?",
+              options: [
+                "His family’s wealth and social position.",
+                "His natural ability without any effort.",
+                "His curiosity, persistence, and willingness to learn.",
+                "His mother’s connections with famous scientists.",
+                "His decision to leave the village immediately."
+              ],
+              k: encodeKey(2),
+              formula: "Identifying Key Supporting Factors in Text",
+              steps: "Faktor utama keberhasilan Arka adalah rasa ingin tahunya (<i>curiosity</i>), kegigihannya belajar setiap malam meski materi sulit (<i>persistence</i>), serta kemauannya untuk terus belajar (<i>willingness to learn</i>)."
+            },
+            {
+              topic: "Inspirational Narrative (Text 2)",
+              passageKey: "text2",
+              q: "How does the old astronomy book influence the development of the plot?",
+              options: [
+                "It creates a new conflict between Arka and his mother.",
+                "It becomes an important resource that helps Arka pursue his dream.",
+                "It causes Arka to lose interest in science.",
+                "It reveals that the traveling scientist is dishonest.",
+                "It prevents Arka from receiving a scholarship."
+              ],
+              k: encodeKey(1),
+              formula: "Plot Development & Turning Point",
+              steps: "Buku astronomi tua pemberian ilmuwan keliling tersebut menjadi sumber belajar utama yang menggerakkan alur cerita hingga Arka berhasil memperoleh beasiswa astronomi."
+            },
+            {
+              topic: "Inspirational Narrative (Text 2)",
+              passageKey: "text2",
+              q: "What can readers infer from Arka’s promise to return to his village?",
+              options: [
+                "He wants to prove that village life is unsuccessful.",
+                "He intends to use his education to benefit other people.",
+                "He regrets receiving a scholarship.",
+                "He believes that education is only important for wealthy children.",
+                "He wants to become more famous than the scientist."
+              ],
+              k: encodeKey(1),
+              formula: "Character Motivation & Inference",
+              steps: "Janji Arka untuk pulang dan membangun pusat belajar (<i>learning center</i>) menunjukkan niatnya memanfaatkan pendidikan yang ia peroleh demi memberi manfaat bagi anak-anak di desanya."
+            },
+            {
+              topic: "Inspirational Narrative (Text 2)",
+              passageKey: "text2",
+              q: "Which of the following would be the most appropriate continuation of the story?",
+              options: [
+                "Arka forgets his village and never contacts his family again.",
+                "Arka becomes an astronomer but refuses to share his knowledge.",
+                "Arka completes his studies and establishes a learning center in his village.",
+                "Arka sells his astronomy book to buy expensive clothes.",
+                "Arka decides that studying science has no purpose."
+              ],
+              k: encodeKey(2),
+              formula: "Predicting Logical Plot Continuation",
+              steps: "Berdasarkan karakter Arka yang gigih serta janjinya kepada sang ibu di paragraf terakhir, kelanjutan cerita yang paling logis adalah Arka menamatkan studinya lalu mendirikan pusat belajar di desanya."
+            },
+            {
+              topic: "Inspirational Narrative (Text 2)",
+              passageKey: "text2",
+              q: "Which theme is most strongly developed throughout the story?",
+              options: [
+                "Curiosity and determination can help people overcome limitations.",
+                "Wealth determines a person’s intelligence.",
+                "Dreams are impossible to achieve in rural areas.",
+                "Success depends entirely on luck.",
+                "Education is only valuable when it brings financial rewards."
+              ],
+              k: encodeKey(0),
+              formula: "Central Theme Identification",
+              steps: "Tema utama yang dibangun sepanjang teks adalah rasa ingin tahu dan tekad kuat (<i>curiosity and determination</i>) mampu membantu seseorang melampaui keterbatasan ekonomi dan fasilitas."
+            }
+          ]
+        },
+
+        // KELOMPOK 3: Text 3 (4 Soal berurutan dalam satu rentang nomor)
+        {
+          groupId: "text-3",
+          shuffleWithin: false,
+          items: [
+            {
+              topic: "Analytical Exposition (Text 3)",
+              passageKey: "text3",
+              q: "How does the writer respond to the argument that English threatens local languages?",
+              options: [
+                "By ignoring the opposing argument.",
+                "By explaining that English learning and cultural preservation can coexist.",
+                "By suggesting that local languages are no longer relevant.",
+                "By claiming that English is easier than all local languages.",
+                "By arguing that everyone must speak English at home."
+              ],
+              k: encodeKey(1),
+              formula: "Counter-Argument & Rebuttal Analysis",
+              steps: "Pada paragraf terakhir, penulis menyanggah anggapan tersebut dengan menegaskan bahwa mempelajari bahasa internasional tidak berarti meninggalkan bahasa ibu, sehingga penguasaan bahasa Inggris dan pelestarian identitas budaya dapat berjalan beriringan (<i>coexist</i>)."
+            },
+            {
+              topic: "Analytical Exposition (Text 3)",
+              passageKey: "text3",
+              q: "Which evidence would provide the strongest support for the writer’s career-related argument?",
+              options: [
+                "A list of popular English movies watched by teenagers.",
+                "A report showing that English proficiency is frequently required in international job vacancies.",
+                "A survey showing that students prefer English songs.",
+                "An article about the history of the English alphabet.",
+                "A collection of English vocabulary used in social media."
+              ],
+              k: encodeKey(1),
+              formula: "Evaluating Supporting Evidence",
+              steps: "Argumen karier penulis membahas perusahaan internasional yang mewajibkan komunikasi bahasa Inggris. Bukti terkuat yang mendukung argumen ini adalah laporan yang menunjukkan bahwa kemahiran bahasa Inggris sering disyaratkan dalam lowongan kerja internasional."
+            },
+            {
+              topic: "Analytical Exposition (Text 3)",
+              passageKey: "text3",
+              q: "What would be the most logical response to someone who claims that English is unnecessary because translation applications already exist?",
+              options: [
+                "Translation applications are always inaccurate and should never be used.",
+                "Learning English is unnecessary because technology can translate everything.",
+                "Direct language proficiency still helps people communicate naturally and understand context more effectively.",
+                "People should stop using translation applications completely.",
+                "English is only useful for translating academic books."
+              ],
+              k: encodeKey(2),
+              formula: "Critical Reasoning & Logical Response",
+              steps: "Respons paling logis dan berimbang terhadap ketergantungan pada aplikasi penerjemah adalah bahwa penguasaan bahasa secara langsung tetap membantu seseorang berkomunikasi secara alami dan memahami konteks secara lebih akurat."
+            },
+            {
+              topic: "Analytical Exposition (Text 3)",
+              passageKey: "text3",
+              q: "Which statement represents the strongest synthesis of the writer’s arguments?",
+              options: [
+                "English is more important than every other language.",
+                "Learning English offers practical benefits while allowing people to preserve their cultural identity.",
+                "International communication should only use English.",
+                "Career success depends entirely on English proficiency.",
+                "Students who cannot speak English will have no future opportunities."
+              ],
+              k: encodeKey(1),
+              formula: "Synthesizing Main Arguments",
+              steps: "Sintesis terbaik merangkum seluruh isi teks secara utuh: belajar bahasa Inggris memberi manfaat praktis di bidang akademik dan karier sekaligus tetap memungkinkan pelestarian identitas budaya."
+            }
+          ]
+        },
+
+        // KELOMPOK 4: Text 4 (5 Soal berurutan dalam satu rentang nomor)
+        {
+          groupId: "text-4",
+          shuffleWithin: false,
+          items: [
+            {
+              topic: "Personal Recount (Text 4)",
+              passageKey: "text4",
+              q: "What is the main topic of the text?",
+              options: [
+                "The writer’s struggle to find new friends in high school.",
+                "The writer’s lasting memories of her first best friend.",
+                "The writer’s anger toward a friend who often broke promises.",
+                "The writer’s experience of studying for exams with classmates.",
+                "The writer’s plan to meet her old friends again."
+              ],
+              k: encodeKey(1),
+              formula: "Main Topic of Recount Text",
+              steps: "Secara keseluruhan, teks menceritakan kenangan mendalam dan tak terlupakan penulis terhadap sahabat pertamanya saat SMP, yakni Sinta."
+            },
+            {
+              topic: "Personal Recount (Text 4)",
+              passageKey: "text4",
+              q: "What can we infer about the writer’s personality when she was younger?",
+              options: [
+                "She disliked sharing secrets with others.",
+                "She was reluctant to depend on other people.",
+                "She became deeply attached to the people close to her.",
+                "She easily made new friends in every school.",
+                "She preferred to spend most of her time alone."
+              ],
+              k: encodeKey(2),
+              formula: "Character Inference from Textual Clues",
+              steps: "Kalimat <i>\"We did everything together... I used to think that nobody could ever replace her\"</i> menunjukkan bahwa saat muda penulis sangat terikat secara emosional (<i>deeply attached</i>) dengan orang terdekatnya."
+            },
+            {
+              topic: "Personal Recount (Text 4)",
+              passageKey: "text4",
+              q: "What does the expression “my first best friend remains the most special one in my life” suggest?",
+              options: [
+                "The writer has never made any other friends.",
+                "The writer considers her first best friend irreplaceable.",
+                "The writer wants to return to junior high school.",
+                "The writer has forgotten her new friends.",
+                "The writer believes that everyone should keep only one friend."
+              ],
+              k: encodeKey(1),
+              formula: "Interpreting Figurative / Emotional Expressions",
+              steps: "Ungkapan tersebut menegaskan bahwa meskipun penulis memiliki teman-teman baru di SMA, posisi sahabat pertamanya tidak tergantikan (<i>irreplaceable</i>)."
+            },
+            {
+              topic: "Personal Recount (Text 4)",
+              passageKey: "text4",
+              q: "Which statements are TRUE according to the text?<div class='statement-list'><div class='statement-row'><span class='statement-roman'>1.</span><span>The writer spent a lot of time with Sinta.</span></div><div class='statement-row'><span class='statement-roman'>2.</span><span>Sinta sometimes forgot her promises.</span></div><div class='statement-row'><span class='statement-roman'>3.</span><span>The writer and Sinta attended the same high school.</span></div><div class='statement-row'><span class='statement-roman'>4.</span><span>The writer thought that Sinta was generous.</span></div></div>",
+              options: [
+                "1 and 2 only.",
+                "2 and 3 only.",
+                "1, 2, and 3 only.",
+                "1, 2, and 4 only.",
+                "1, 2, 3, and 4."
+              ],
+              k: encodeKey(3),
+              formula: "Detail Verification (True Statements)",
+              steps: "Pernyataan (1) benar (<i>We did everything together</i>), (2) benar (<i>sometimes forgot her promises</i>), (3) salah karena mereka masuk SMA yang berbeda (<i>went to different high schools</i>), dan (4) benar (<i>She was truly generous</i>)."
+            },
+            {
+              topic: "Personal Recount (Text 4)",
+              passageKey: "text4",
+              q: "Read the statements carefully!<div class='statement-list'><div class='statement-row'><span class='statement-roman'>1.</span><span>Sinta was always on time and kept every promise.</span></div><div class='statement-row'><span class='statement-roman'>2.</span><span>The writer lost contact with Sinta after graduation.</span></div><div class='statement-row'><span class='statement-roman'>3.</span><span>The writer says that her new friends feel exactly like Sinta.</span></div><div class='statement-row'><span class='statement-roman'>4.</span><span>Sinta helped the writer when she was in trouble.</span></div></div>Choose the option that represents the correct combination of True (T) and False (F) statements based on the text!",
+              options: [
+                "T – T – F – F",
+                "T – F – T – F",
+                "F – T – T – F",
+                "F – T – F – T",
+                "F – F – T – T"
+              ],
+              k: encodeKey(3),
+              formula: "True / False Statement Evaluation",
+              steps: "Pernyataan 1 <strong>False</strong> (Sinta sering terlambat dan lupa janji); Pernyataan 2 <strong>True</strong> (hilang kontak setelah lulus); Pernyataan 3 <strong>False</strong> (teman baru tidak ada yang terasa sama persis); Pernyataan 4 <strong>True</strong> (selalu menolong saat penulis kesulitan). Urutannya: <strong>F – T – F – T</strong>."
+            }
+          ]
+        },
+
+        // KELOMPOK 5: Direct, Indirect & Reported Speech (11 Soal dalam 1 rentang kelompok)
+        {
+          groupId: "reported-speech",
+          shuffleWithin: true,
+          items: [
+            {
+              topic: "Direct & Indirect Speech",
+              q: "Choose the correct verb!<br><strong>Direct Speech:</strong> “My sister likes spicy food,” said Rina.<br><strong>Indirect Speech:</strong> Rina said that her sister ______ spicy food.",
+              options: [
+                "Liked",
+                "Like",
+                "Likes",
+                "Liking",
+                "Is like"
+              ],
+              k: encodeKey(0),
+              formula: "Backshift: Simple Present &rarr; Simple Past",
+              steps: "Karena <i>reporting verb</i> berbentuk lampau (<i>said</i>), kata kerja <i>likes</i> (Simple Present) mengalami perubahan mundur (<i>backshift</i>) menjadi bentuk lampau <strong>liked</strong> (Simple Past)."
+            },
+            {
+              topic: "Reported Speech",
+              q: "A student wrote the following sentence:<br><strong>Direct Speech:</strong> “My father works at a car factory,” Andi said.<br><strong>Reported Speech:</strong> Andi said that his father worked at a car factory.<br>Why is the reported speech grammatically correct?",
+              options: [
+                "Because Simple Present always changes into Past Perfect.",
+                "Because the subject must always change into a plural form.",
+                "Because the reporting verb is in the past, so the tense undergoes backshift.",
+                "Because the sentence describes an action that happened yesterday.",
+                "Because all statements must use Past Continuous in reported speech."
+              ],
+              k: encodeKey(2),
+              formula: "Rule of Tense Backshift in Reported Speech",
+              steps: "Kalimat tidak langsung tersebut benar karena kata kerja pelapornya (<i>said</i>) berbentuk lampau, sehingga <i>tense</i> pada klausa isi mengalami pergeseran mundur (<i>backshift</i>) dari Simple Present (<i>works</i>) menjadi Simple Past (<i>worked</i>)."
+            },
+            {
+              topic: "Reported Speech",
+              q: "Read the following situation:<br>During an interview, a student said, “I am currently preparing for an English competition.” The interviewer wrote a report about the interview two days later.<br>Which sentence should the interviewer write?",
+              options: [
+                "The student said that he is currently preparing for an English competition.",
+                "The student said that he had prepared for an English competition.",
+                "The student said that he was currently preparing for an English competition.",
+                "The student said that he has been preparing for an English competition.",
+                "The student said that he will prepare for an English competition."
+              ],
+              k: encodeKey(2),
+              formula: "Backshift: Present Continuous &rarr; Past Continuous",
+              steps: "Karena laporan ditulis dua hari kemudian (<i>said</i>), bentuk <i>Present Continuous</i> (<i>am currently preparing</i>) berubah menjadi <i>Past Continuous</i> (<strong>was currently preparing</strong>)."
+            },
+            {
+              topic: "Reported Speech",
+              q: "A teacher asked students to identify the correct transformation.<br><strong>Direct Speech:</strong> “I was watching a documentary when my mother arrived,” Sinta said.<br>Which transformation is the most grammatically appropriate?",
+              options: [
+                "Sinta said that she was watching a documentary when her mother arrived.",
+                "Sinta said that she had been watching a documentary when her mother had arrived.",
+                "Sinta said that she is watching a documentary when her mother arrives.",
+                "Sinta said that she had watched a documentary when her mother arrives.",
+                "Sinta said that she has been watching a documentary when her mother arrived."
+              ],
+              k: encodeKey(0),
+              formula: "Time Clause Exception in Reported Speech",
+              steps: "Pada pola <i>Past Continuous + when + Simple Past</i> yang menyatakan dua kejadian lampau bersamaan, kedua <i>tense</i> dipertahankan dalam <i>reported speech</i> (<strong>was watching ... when her mother arrived</strong>) agar urutan kejadian tidak berubah makna."
+            },
+            {
+              topic: "Reported Speech",
+              q: "A student made a mistake when changing direct speech into reported speech.<br><strong>Direct Speech:</strong> “I am studying for my examination,” Riko said.<br><strong>Incorrect Reported Speech:</strong> Riko said that he had studied for his examination.<br>What is the main grammatical mistake?",
+              options: [
+                "The pronoun “I” should remain unchanged.",
+                "The verb should be changed into Simple Past only.",
+                "The Present Continuous form should change into Past Continuous, not Past Perfect.",
+                "The verb should remain in Present Continuous.",
+                "The sentence should use Past Perfect Continuous."
+              ],
+              k: encodeKey(2),
+              formula: "Present Continuous &rarr; Past Continuous (Not Past Perfect)",
+              steps: "Kesalahannya terletak pada pemilihan <i>tense</i>: bentuk <i>Present Continuous</i> (<i>am studying</i>) seharusnya diubah menjadi <i>Past Continuous</i> (<i>was studying</i>), bukan <i>Past Perfect</i> (<i>had studied</i>)."
+            },
+            {
+              topic: "Reported Speech",
+              q: "Consider the following statements:<br><strong>Statement 1:</strong> “I work at a hospital,” she said.<br><strong>Statement 2:</strong> “I was working at a hospital,” she said.<br>Which pair of reported speech sentences is correct?",
+              options: [
+                "She said that she worked at a hospital. / She said that she had been working at a hospital.",
+                "She said that she had worked at a hospital. / She said that she was working at a hospital.",
+                "She said that she was working at a hospital. / She said that she had worked at a hospital.",
+                "She said that she works at a hospital. / She said that she has worked at a hospital.",
+                "She said that she had been working at a hospital. / She said that she worked at a hospital."
+              ],
+              k: encodeKey(0),
+              formula: "Simple Present &rarr; Simple Past | Past Continuous &rarr; Past Perfect Continuous",
+              steps: "Pada <i>Statement 1</i>, Simple Present (<i>work</i>) berubah menjadi Simple Past (<i>worked</i>). Pada <i>Statement 2</i>, Past Continuous (<i>was working</i>) mundur menjadi Past Perfect Continuous (<i>had been working</i>)."
+            },
+            {
+              topic: "Reported Speech",
+              q: "Consider the following statement:<br>“I am going to visit my uncle tomorrow,” Dewi said.<br>Which reported speech correctly represents the original statement?",
+              options: [
+                "Dewi said that she is going to visit her uncle tomorrow.",
+                "Dewi said that she was going to visit her uncle the following day.",
+                "Dewi said that she had gone to visit her uncle the previous day.",
+                "Dewi said that I was going to visit her uncle the following day.",
+                "Dewi said that she will visit her uncle the following day."
+              ],
+              k: encodeKey(1),
+              formula: "Backshift of Future Intention & Time Expression",
+              steps: "Terjadi tiga penyesuaian wajib: <i>am going to</i> berubah menjadi <i>was going to</i>, kata ganti milik <i>my</i> berubah menjadi <i>her</i>, dan keterangan waktu <i>tomorrow</i> berubah menjadi <strong>the following day</strong>."
+            },
+            {
+              topic: "Reported Speech",
+              q: "Read the following situation:<br>During a school meeting, the principal said, “We have completed the new laboratory.” A secretary wrote the meeting report a week later.<br>Which sentence should the secretary write?",
+              options: [
+                "The principal said that they have completed the new laboratory.",
+                "The principal said that they had completed the new laboratory.",
+                "The principal said that they would complete the new laboratory.",
+                "The principal said that we had completed the new laboratory.",
+                "The principal said that they were completing the new laboratory."
+              ],
+              k: encodeKey(1),
+              formula: "Backshift: Present Perfect &rarr; Past Perfect",
+              steps: "Karena laporan dibuat seminggu kemudian (<i>said</i>), subjek <i>We</i> berubah menjadi <i>they</i>, dan <i>Present Perfect</i> (<i>have completed</i>) mundur menjadi <i>Past Perfect</i> (<strong>had completed</strong>)."
+            },
+            {
+              topic: "Reported Speech",
+              q: "A teacher asked students to explain the following transformation.<br><strong>Direct Speech:</strong> “I will join the English club next month,” Fajar said.<br><strong>Reported Speech:</strong> Fajar said that he would join the English club the following month.<br>Why is the reported speech grammatically correct?",
+              options: [
+                "Because “will” changes into “would” and “next month” changes into “the following month.”",
+                "Because Simple Future always changes into Simple Past.",
+                "Because the subject must be changed into a plural form.",
+                "Because the sentence describes an action that finished yesterday.",
+                "Because all time expressions remain unchanged in reported speech."
+              ],
+              k: encodeKey(0),
+              formula: "Modal & Time Marker Shift (will &rarr; would, next month &rarr; the following month)",
+              steps: "Transformasi tersebut tepat karena kata kerja bantu <i>will</i> berubah menjadi bentuk lampaunya (<i>would</i>) dan keterangan waktu <i>next month</i> disesuaikan menjadi <i>the following month</i>."
+            },
+            {
+              topic: "Reported Speech",
+              q: "A student made a mistake when changing direct speech into reported speech.<br><strong>Direct Speech:</strong> “My brother is repairing the car,” Hadi said.<br><strong>Incorrect Reported Speech:</strong> Hadi said that his brother repaired the car.<br>What is the main grammatical mistake?",
+              options: [
+                "The pronoun “my” should remain unchanged.",
+                "Present Continuous should change into Past Continuous, not Simple Past.",
+                "The verb should remain in Present Continuous.",
+                "The verb should be changed into Past Perfect Continuous.",
+                "The reporting verb should be changed into the present form."
+              ],
+              k: encodeKey(1),
+              formula: "Present Continuous &rarr; Past Continuous (Not Simple Past)",
+              steps: "Kesalahannya adalah mengubah <i>Present Continuous</i> (<i>is repairing</i>) menjadi <i>Simple Past</i> (<i>repaired</i>). Seharusnya diubah menjadi <i>Past Continuous</i> (<i>was repairing</i>)."
+            },
+            {
+              topic: "Reported Speech",
+              q: "Consider the following statements:<br><strong>Statement 1:</strong> “I live in Bandung,” he said.<br><strong>Statement 2:</strong> “I lived in Bandung,” he said.<br>Which pair of reported speech sentences is correct?",
+              options: [
+                "He said that he lives in Bandung. / He said that he has lived in Bandung.",
+                "He said that he had lived in Bandung. / He said that he lived in Bandung.",
+                "He said that he lived in Bandung. / He said that he had lived in Bandung.",
+                "He said that he was living in Bandung. / He said that he lived in Bandung.",
+                "He said that he had been living in Bandung. / He said that he was living in Bandung."
+              ],
+              k: encodeKey(2),
+              formula: "Simple Present &rarr; Simple Past | Simple Past &rarr; Past Perfect",
+              steps: "Pada <i>Statement 1</i>, Simple Present (<i>live</i>) berubah menjadi Simple Past (<i>lived</i>). Pada <i>Statement 2</i>, Simple Past (<i>lived</i>) mundur satu tingkat menjadi Past Perfect (<i>had lived</i>)."
+            }
+          ]
+        },
+
+        // KELOMPOK 6: Jumbled Words (6 Soal dalam 1 rentang kelompok)
+        {
+          groupId: "jumbled-words",
+          shuffleWithin: true,
+          items: [
+            {
+              topic: "Jumbled Words",
+              q: "<strong>Situation:</strong> A student is explaining the importance of environmental awareness.<br><strong>Jumbled Words:</strong> (people – should – reduce – plastic – waste – because – it – causes – environmental – problems)<br>Choose the correct sentence.",
+              options: [
+                "Because people should reduce plastic waste, it environmental problems causes.",
+                "People should reduce plastic waste because it causes environmental problems.",
+                "People reduce should plastic waste because causes it environmental problems.",
+                "Plastic waste should people reduce because environmental problems it causes.",
+                "People should because reduce plastic waste it causes environmental problems."
+              ],
+              k: encodeKey(1),
+              formula: "Subjek + Modal + V1 + Objek + because + Klausa Sebab",
+              steps: "Susunan kalimat sebab-akibat yang benar mengikuti pola S + Modal + V1 + O + <i>because</i> + S + V1 + O: <strong>People should reduce plastic waste because it causes environmental problems.</strong>"
+            },
+            {
+              topic: "Jumbled Words",
+              q: "<strong>Situation:</strong> A mechanic explains why regular vehicle maintenance is important.<br><strong>Jumbled Words:</strong> (if – vehicle – owners – maintain – their – engines – regularly – they – can – prevent – serious – problems)<br>Choose the most appropriate sentence.",
+              options: [
+                "If vehicle owners regularly their engines maintain, they can prevent serious problems.",
+                "Vehicle owners if maintain their engines regularly, serious problems can prevent they.",
+                "If regularly vehicle owners maintain their engines, they can preventing serious problems.",
+                "If vehicle owners maintain their engines regularly, they can prevent serious problems.",
+                "They can prevent serious problems if vehicle owners their engines maintain regularly."
+              ],
+              k: encodeKey(3),
+              formula: "Conditional Sentence Type 1 (If + Simple Present, S + can + V1)",
+              steps: "Susunan <i>Conditional Sentence Type 1</i> yang baku meletakkan <i>adverb of frequency</i> (<i>regularly</i>) di akhir klausa syarat: <strong>If vehicle owners maintain their engines regularly, they can prevent serious problems.</strong>"
+            },
+            {
+              topic: "Jumbled Words",
+              q: "<strong>Situation:</strong> A company wants to explain the importance of teamwork in completing a project.<br><strong>Jumbled Words:</strong> (the – project – could – not – have – been – completed – successfully – without – effective – teamwork)<br>Choose the correct arrangement.",
+              options: [
+                "The project could not been have completed successfully without effective teamwork.",
+                "Without effective teamwork, the project successfully could not have completed been.",
+                "The project could not have been completed successfully without effective teamwork.",
+                "The project could not have successfully completing without effective teamwork.",
+                "The project have could not been completed successfully without effective teamwork."
+              ],
+              k: encodeKey(2),
+              formula: "Passive Past Modal: S + could not have been + V3",
+              steps: "Struktur pasif dengan modal lampau yang benar adalah <i>could not have been + Verb 3</i>: <strong>The project could not have been completed successfully without effective teamwork.</strong>"
+            },
+            {
+              topic: "Jumbled Words",
+              q: "<strong>Situation:</strong> A student explains why reading is a useful habit.<br><strong>Jumbled Words:</strong> (although – reading – takes – time – it – improves – our – vocabulary – and – knowledge)<br>Choose the correct sentence.",
+              options: [
+                "Although takes reading time, it improves our vocabulary and knowledge.",
+                "Reading although takes time, improves it our vocabulary and knowledge.",
+                "It improves our vocabulary and knowledge although reading time takes.",
+                "Although reading takes time, it improves our vocabulary and knowledge.",
+                "Although reading takes time, improves it our knowledge and vocabulary."
+              ],
+              k: encodeKey(3),
+              formula: "Concessive Clause: Although + S + V, S + V",
+              steps: "Konjungsi <i>although</i> diikuti klausa lengkap (S + V) dan dipisahkan koma sebelum klausa utama: <strong>Although reading takes time, it improves our vocabulary and knowledge.</strong>"
+            },
+            {
+              topic: "Jumbled Words",
+              q: "<strong>Situation:</strong> A teacher wants to describe a student who joined a science competition.<br><strong>Jumbled Words:</strong> (the – girl – who – joined – the – science – competition – is – my – classmate)<br>Which arrangement is correct?",
+              options: [
+                "The girl joined who the science competition is my classmate.",
+                "The girl who joined the science competition is my classmate.",
+                "Who joined the science competition the girl is my classmate.",
+                "The girl who the science competition joined is my classmate.",
+                "The science competition who joined the girl is my classmate."
+              ],
+              k: encodeKey(1),
+              formula: "Adjective / Relative Clause (Noun + who + Verb)",
+              steps: "Klausa relatif <i>who joined the science competition</i> diletakkan tepat setelah kata benda yang dijelaskan (<i>The girl</i>), lalu diikuti predikat utama (<i>is my classmate</i>)."
+            },
+            {
+              topic: "Jumbled Words",
+              q: "<strong>Situation:</strong> A student is reporting what her friend said about homework.<br><strong>Jumbled Words:</strong> (he – said – that – he – had – finished – his – homework – before – dinner)<br>Which sentence is correct?",
+              options: [
+                "He said that had he finished his homework before dinner.",
+                "He said that he finished had his homework before dinner.",
+                "He said that he had finished his homework before dinner.",
+                "He said that he his homework had finished before dinner.",
+                "He said that he had finished before his homework dinner."
+              ],
+              k: encodeKey(2),
+              formula: "Reported Statement: S + said that + S + had + V3",
+              steps: "Susunan kalimat berita dalam <i>Reported Speech</i> menggunakan urutan normal Subjek + <i>had</i> + Verb 3: <strong>He said that he had finished his homework before dinner.</strong>"
+            }
+          ]
+        },
+
+        // KELOMPOK 7: Error Recognition (6 Soal dalam 1 rentang kelompok)
+        {
+          groupId: "error-recognition",
+          shuffleWithin: true,
+          items: [
+            {
+              topic: "Error Recognition",
+              q: "Identify the underlined/bracketed part (A, B, C, or D) that contains a grammatical error. Choose E if there is no error.<br><br>Rina said that she <strong><u>(A) is</u></strong> very tired because <strong><u>(B) she had</u></strong> worked all day <strong><u>(C) at the school</u></strong> <strong><u>(D) yesterday</u></strong>.",
+              options: [
+                "(A) is",
+                "(B) she had",
+                "(C) at the school",
+                "(D) yesterday",
+                "(E) No error"
+              ],
+              k: encodeKey(0),
+              formula: "Tense Consistency in Reported Speech",
+              steps: "Karena kata kerja pengantar berbentuk lampau (<i>said</i>), kata kerja <i>is</i> harus mengalami <i>backshift</i> menjadi bentuk lampau <strong>was</strong>."
+            },
+            {
+              topic: "Error Recognition",
+              q: "Identify the underlined/bracketed part (A, B, C, or D) that contains a grammatical error. Choose E if there is no error.<br><br>The students said that they <strong><u>(A) were preparing</u></strong> for the examination <strong><u>(B) at that moment</u></strong> because they <strong><u>(C) had an important test</u></strong> <strong><u>(D) the next day</u></strong>.",
+              options: [
+                "(A) were preparing",
+                "(B) at that moment",
+                "(C) had an important test",
+                "(D) the next day",
+                "(E) No error"
+              ],
+              k: encodeKey(4),
+              formula: "Complete Grammatical Accuracy Check",
+              steps: "Seluruh unsur kalimat sudah tepat sesuai kaidah <i>reported speech</i>: <i>said</i> diikuti <i>were preparing</i> (Past Continuous), <i>at that moment</i> (perubahan dari <i>now</i>), <i>had</i> (Simple Past), dan <i>the next day</i> (perubahan dari <i>tomorrow</i>)."
+            },
+            {
+              topic: "Error Recognition",
+              q: "Identify the underlined/bracketed part (A, B, C, or D) that contains a grammatical error. Choose E if there is no error.<br><br>The manager announced that the company <strong><u>(A) was opening</u></strong> a new branch <strong><u>(B) the following year</u></strong>, although they <strong><u>(C) are still preparing</u></strong> <strong><u>(D) the documents</u></strong>.",
+              options: [
+                "(A) was opening",
+                "(B) the following year",
+                "(C) are still preparing",
+                "(D) the documents",
+                "(E) No error"
+              ],
+              k: encodeKey(2),
+              formula: "Parallel Past Tense in Reported Clauses",
+              steps: "Karena <i>reporting verb</i> berupa bentuk lampau (<i>announced</i>), klausa berikutnya juga harus disesuaikan ke bentuk lampau menjadi <strong>were still preparing</strong>."
+            },
+            {
+              topic: "Error Recognition",
+              q: "Identify the underlined/bracketed part (A, B, C, or D) that contains a grammatical error. Choose E if there is no error.<br><br>Tono said that he <strong><u>(A) has finished</u></strong> his project because he <strong><u>(B) had worked</u></strong> hard <strong><u>(C) the previous week</u></strong> and <strong><u>(D) asked</u></strong> his friends for help.",
+              options: [
+                "(A) has finished",
+                "(B) had worked",
+                "(C) the previous week",
+                "(D) asked",
+                "(E) No error"
+              ],
+              k: encodeKey(0),
+              formula: "Backshift: Present Perfect &rarr; Past Perfect",
+              steps: "Karena diawali kata kerja pelapor lampau (<i>said</i>), bentuk <i>Present Perfect</i> (<i>has finished</i>) seharusnya diubah menjadi <i>Past Perfect</i> (<strong>had finished</strong>)."
+            },
+            {
+              topic: "Error Recognition",
+              q: "Identify the underlined/bracketed part (A, B, C, or D) that contains a grammatical error. Choose E if there is no error.<br><br>The teacher explained that the students <strong><u>(A) had submitted</u></strong> their reports <strong><u>(B) before the deadline</u></strong> and <strong><u>(C) they</u></strong> <strong><u>(D) were very happy</u></strong>.",
+              options: [
+                "(A) had submitted",
+                "(B) before the deadline",
+                "(C) they",
+                "(D) were very happy",
+                "(E) No error"
+              ],
+              k: encodeKey(4),
+              formula: "Past Perfect & Simple Past Agreement",
+              steps: "Penggunaan <i>had submitted</i> (Past Perfect) setelah <i>explained</i> serta klausa setara <i>they were very happy</i> (Simple Past) sudah benar secara tata bahasa."
+            },
+            {
+              topic: "Error Recognition",
+              q: "Identify the underlined/bracketed part (A, B, C, or D) that contains a grammatical error. Choose E if there is no error.<br><br>The doctor told the patient that he <strong><u>(A) would recover</u></strong> <strong><u>(B) soon</u></strong> <strong><u>(C) if he takes</u></strong> <strong><u>(D) the medicine regularly</u></strong>.",
+              options: [
+                "(A) would recover",
+                "(B) soon",
+                "(C) if he takes",
+                "(D) the medicine regularly",
+                "(E) No error"
+              ],
+              k: encodeKey(2),
+              formula: "Conditional Clause Backshift (takes &rarr; took)",
+              steps: "Karena klausa utama menggunakan <i>would recover</i> (bentuk lampau dari <i>will recover</i>), klausa syarat di belakangnya juga harus bergeser mundur dari Simple Present (<i>takes</i>) menjadi Simple Past (<strong>if he took</strong>)."
+            }
+          ]
+        },
+
+        // KELOMPOK 8: Imperative Sentences (4 Soal dalam 1 rentang kelompok)
+        {
+          groupId: "imperative-sentences",
+          shuffleWithin: true,
+          items: [
+            {
+              topic: "Imperative Sentences",
+              q: "Choose the correct instruction for operating a computer!",
+              options: [
+                "Turns on the computer!",
+                "Turning on the computer!",
+                "Turn on the computer!",
+                "Turned on the computer!",
+                "To turns on the computer!"
+              ],
+              k: encodeKey(2),
+              formula: "Imperative Sentence: Bare Infinitive (Verb 1)",
+              steps: "Kalimat perintah atau instruksi (<i>imperative sentence</i>) selalu diawali kata kerja dasar (<i>Verb 1</i>) tanpa akhiran <i>-s</i>, <i>-ing</i>, ataupun <i>-ed</i>: <strong>Turn on the computer!</strong>"
+            },
+            {
+              topic: "Imperative Sentences",
+              q: "Choose the correct imperative sentence!",
+              options: [
+                "You closes the window.",
+                "Closing the window!",
+                "Closed the window!",
+                "Close the window!",
+                "Closes the window!"
+              ],
+              k: encodeKey(3),
+              formula: "Imperative Structure: Verb 1 + Object",
+              steps: "Kalimat perintah langsung diawali <i>Verb 1</i> tanpa subjek maupun imbuhan: <strong>Close the window!</strong>"
+            },
+            {
+              topic: "Imperative Sentences",
+              q: "Choose the correct instruction for washing hands!",
+              options: [
+                "Washes your hands with soap!",
+                "Wash your hands with soap!",
+                "Washing your hands with soap!",
+                "Washed your hands with soap!",
+                "To washes your hands with soap!"
+              ],
+              k: encodeKey(1),
+              formula: "Instructional Imperative (Verb 1)",
+              steps: "Instruksi langkah prosedur menggunakan kata kerja dasar (<i>Verb 1</i>) di awal kalimat: <strong>Wash your hands with soap!</strong>"
+            },
+            {
+              topic: "Imperative Sentences",
+              q: "Which sentence is an instruction for making tea?",
+              options: [
+                "The tea is very hot.",
+                "I drink tea every morning.",
+                "She makes tea for her family.",
+                "The kitchen smells nice.",
+                "Pour hot water into the cup!"
+              ],
+              k: encodeKey(4),
+              formula: "Distinguishing Imperative vs. Declarative Sentences",
+              steps: "Pilihan A, B, C, dan D merupakan kalimat pernyataan (<i>declarative</i>). Hanya pilihan E (<strong>Pour hot water into the cup!</strong>) yang diawali <i>Verb 1</i> sebagai kalimat instruksi."
+            }
+          ]
+        }
+      ];
+
+      // Fisher-Yates Shuffle dasar
+      function shuffleArray(list) {
+        const arr = list.slice();
+        for (let i = arr.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          const temp = arr[i];
+          arr[i] = arr[j];
+          arr[j] = temp;
+        }
+        return arr;
+      }
+
+      // Acak urutan berdasarkan pengelompokan bobot/hubungan soal + acak pilihan PG (A-E)
+      function prepareQuizData(groups) {
+        // 1. Acak urutan kelompok (cluster) agar setiap kelompok soal tetap berada dalam 1 rentang nomor berurutan
+        const shuffledGroups = shuffleArray(groups);
+
+        // 2. Gabungkan tiap kelompok; jika shuffleWithin = true, acak juga urutan soal di dalam kelompok tersebut
+        const flattenedQuestions = [];
+        shuffledGroups.forEach(function (grp) {
+          const groupItems = grp.shuffleWithin ? shuffleArray(grp.items) : grp.items.slice();
+          groupItems.forEach(function (item) {
+            flattenedQuestions.push(item);
+          });
+        });
+
+        // 3. Acak susunan opsi PG (A-E) pada setiap soal dan perbarui kunci terenkripsi
+        return flattenedQuestions.map(function (item) {
+          const origCorrectIdx = decodeKey(item.k);
+          const pairedOptions = item.options.map(function (optText, idx) {
+            return {
+              text: optText,
+              isCorrect: idx === origCorrectIdx
+            };
+          });
+          const shuffledOptions = shuffleArray(pairedOptions);
+          const newCorrectIdx = shuffledOptions.findIndex(function (opt) {
+            return opt.isCorrect;
+          });
+
+          return {
+            topic: item.topic,
+            passageKey: item.passageKey || null,
+            q: item.q,
+            options: shuffledOptions.map(function (opt) { return opt.text; }),
+            k: encodeKey(newCorrectIdx),
+            formula: item.formula,
+            steps: item.steps
+          };
+        });
+      }
+
+      let questions = prepareQuizData(questionGroups);
+      const letters = ["A", "B", "C", "D", "E"];
+      let currentIndex = 0;
+      let userAnswers = new Array(questions.length).fill(null);
+      let revealedQuestions = new Array(questions.length).fill(false);
+      let isSubmitted = false;
+      let studyMode = false;
+
+      const elWelcomePopup = document.getElementById("welcomePopup");
+      const elBtnClosePopup = document.getElementById("btnClosePopup");
+      const elBtnStartQuiz = document.getElementById("btnStartQuiz");
+      const elBtnOpenDonate = document.getElementById("btnOpenDonate");
+
+      const elResultScreen = document.getElementById("resultScreen");
+      const elQuizMainGrid = document.getElementById("quizMainGrid");
+      const elMobileToolbar = document.getElementById("mobileToolbar");
+
+      const elQuestionBadge = document.getElementById("questionBadge");
+      const elQuestionTopic = document.getElementById("questionTopic");
+      const elPassageBox = document.getElementById("passageBox");
+      const elPassageTitle = document.getElementById("passageTitle");
+      const elPassageBody = document.getElementById("passageBody");
+      const elQuestionText = document.getElementById("questionText");
+      const elOptionsList = document.getElementById("optionsList");
+      const elFinishPrompt = document.getElementById("finishPrompt");
+      const elFinishPromptText = document.getElementById("finishPromptText");
+      const elBtnPromptSeeScore = document.getElementById("btnPromptSeeScore");
+
+      const elExplanationBox = document.getElementById("explanationBox");
+      const elFormulaText = document.getElementById("formulaText");
+      const elExplanationSteps = document.getElementById("explanationSteps");
+      const elNavGrid = document.getElementById("navGrid");
+
+      const elProgressFill = document.getElementById("progressFill");
+      const elAnsweredLabel = document.getElementById("answeredLabel");
+      const elPercentLabel = document.getElementById("percentLabel");
+      const elMobileProgressFill = document.getElementById("mobileProgressFill");
+      const elMobileAnsweredLabel = document.getElementById("mobileAnsweredLabel");
+      const elMobilePercentLabel = document.getElementById("mobilePercentLabel");
+
+      const elBtnPrev = document.getElementById("btnPrev");
+      const elBtnNext = document.getElementById("btnNext");
+      const elBtnNextLabel = document.getElementById("btnNextLabel");
+      const elBtnCheckSingle = document.getElementById("btnCheckSingle");
+      const elBtnToggleStudy = document.getElementById("btnToggleStudy");
+      const elStudyBtnLabel = document.getElementById("studyBtnLabel");
+      const elBtnHeaderGrade = document.getElementById("btnHeaderGrade");
+      const elHeaderGradeLabel = document.getElementById("headerGradeLabel");
+
+      const elSidebarDrawer = document.getElementById("sidebarDrawer");
+      const elBtnOpenNavDrawer = document.getElementById("btnOpenNavDrawer");
+      const elBtnCloseNavDrawer = document.getElementById("btnCloseNavDrawer");
+      const elBtnDrawerSeeScore = document.getElementById("btnDrawerSeeScore");
+      const elBtnDrawerReset = document.getElementById("btnDrawerReset");
+      const elBtnReviewAnswers = document.getElementById("btnReviewAnswers");
+      const elBtnResetFromResult = document.getElementById("btnResetFromResult");
+
+      function openWelcomePopup() {
+        elWelcomePopup.classList.add("open");
+      }
+
+      function closeWelcomePopup() {
+        elWelcomePopup.classList.remove("open");
+      }
+
+      elBtnClosePopup.addEventListener("click", closeWelcomePopup);
+      elBtnStartQuiz.addEventListener("click", closeWelcomePopup);
+      elBtnOpenDonate.addEventListener("click", openWelcomePopup);
+      elWelcomePopup.addEventListener("click", function (e) {
+        if (e.target === elWelcomePopup) closeWelcomePopup();
+      });
+
+      elBtnOpenNavDrawer.addEventListener("click", function () {
+        elSidebarDrawer.classList.add("mobile-open");
+      });
+
+      elBtnCloseNavDrawer.addEventListener("click", function () {
+        elSidebarDrawer.classList.remove("mobile-open");
+      });
+
+      elSidebarDrawer.addEventListener("click", function (e) {
+        if (e.target === elSidebarDrawer) {
+          elSidebarDrawer.classList.remove("mobile-open");
+        }
+      });
+
+      function getCheckSvg() {
+        return `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>`;
+      }
+
+      function getCrossSvg() {
+        return `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>`;
+      }
+
+      function showResultScreen() {
+        isSubmitted = true;
+        elSidebarDrawer.classList.remove("mobile-open");
+
+        let correct = 0;
+        let wrong = 0;
+        let empty = 0;
+
+        userAnswers.forEach(function (ans, idx) {
+          const correctIdx = decodeKey(questions[idx].k);
+          if (ans === null) {
+            empty++;
+          } else if (ans === correctIdx) {
+            correct++;
+          } else {
+            wrong++;
+          }
+        });
+
+        const score = Math.round((correct / questions.length) * 100);
+        document.getElementById("scoreValue").textContent = score;
+        document.getElementById("correctCount").textContent = `${correct} Benar`;
+        document.getElementById("wrongCount").textContent = `${wrong} Salah`;
+        document.getElementById("emptyCount").textContent = `${empty} Kosong`;
+
+        let predicate = "Perlu Latihan Lagi";
+        if (score >= 90) predicate = "Sangat Memuaskan";
+        else if (score >= 75) predicate = "Tuntas & Baik";
+        else if (score >= 60) predicate = "Cukup Baik";
+        document.getElementById("gradePredicate").textContent = predicate;
+
+        elQuizMainGrid.style.display = "none";
+        elMobileToolbar.style.display = "none";
+        elResultScreen.classList.add("visible");
+        elHeaderGradeLabel.textContent = "Lihat Nilai";
+
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      function returnToQuizReview(targetIndex) {
+        elResultScreen.classList.remove("visible");
+        elQuizMainGrid.style.display = "";
+        elMobileToolbar.style.display = "";
+        currentIndex = typeof targetIndex === "number" ? targetIndex : 0;
+        renderQuestion();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      function resetAll() {
+        questions = prepareQuizData(questionGroups);
+        currentIndex = 0;
+        userAnswers = new Array(questions.length).fill(null);
+        revealedQuestions = new Array(questions.length).fill(false);
+        isSubmitted = false;
+        studyMode = false;
+        elBtnToggleStudy.classList.remove("active");
+        elStudyBtnLabel.textContent = "Pembahasan";
+        elSidebarDrawer.classList.remove("mobile-open");
+
+        elResultScreen.classList.remove("visible");
+        elQuizMainGrid.style.display = "";
+        elMobileToolbar.style.display = "";
+
+        updateProgress();
+        renderQuestion();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      function renderNavGrid() {
+        elNavGrid.innerHTML = "";
+        questions.forEach(function (_, idx) {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "nav-num";
+          btn.textContent = idx + 1;
+          if (idx === currentIndex) btn.classList.add("current");
+
+          if (isSubmitted) {
+            const correctIdx = decodeKey(questions[idx].k);
+            if (userAnswers[idx] === correctIdx) {
+              btn.classList.add("graded-correct");
+            } else if (userAnswers[idx] !== null) {
+              btn.classList.add("graded-wrong");
+            }
+          } else if (userAnswers[idx] !== null) {
+            btn.classList.add("answered");
+          }
+
+          btn.addEventListener("click", function () {
+            currentIndex = idx;
+            elSidebarDrawer.classList.remove("mobile-open");
+            renderQuestion();
+          });
+          elNavGrid.appendChild(btn);
+        });
+      }
+
+      function updateProgress() {
+        const answeredCount = userAnswers.filter(function (a) { return a !== null; }).length;
+        const pct = Math.round((answeredCount / questions.length) * 100);
+
+        elProgressFill.style.width = `${pct}%`;
+        elAnsweredLabel.textContent = `${answeredCount} / ${questions.length} Terjawab`;
+        elPercentLabel.textContent = `${pct}%`;
+
+        elMobileProgressFill.style.width = `${pct}%`;
+        elMobileAnsweredLabel.textContent = `${answeredCount}/${questions.length} Terjawab`;
+        elMobilePercentLabel.textContent = `${pct}%`;
+      }
+
+      function renderQuestion() {
+        const item = questions[currentIndex];
+        const correctIdx = decodeKey(item.k);
+        const selected = userAnswers[currentIndex];
+        const showKey = isSubmitted || studyMode || revealedQuestions[currentIndex];
+        const answeredCount = userAnswers.filter(function (a) { return a !== null; }).length;
+        const allAnswered = answeredCount === questions.length;
+        const isLastQuestion = currentIndex === questions.length - 1;
+
+        elQuestionBadge.textContent = `Soal ${currentIndex + 1} dari ${questions.length}`;
+        elQuestionTopic.textContent = item.topic;
+
+        if (item.passageKey && passages[item.passageKey]) {
+          elPassageTitle.textContent = passages[item.passageKey].title;
+          elPassageBody.innerHTML = passages[item.passageKey].html;
+          elPassageBox.classList.add("visible");
+        } else {
+          elPassageBox.classList.remove("visible");
+          elPassageBody.innerHTML = "";
+        }
+
+        elQuestionText.innerHTML = item.q;
+
+        elOptionsList.innerHTML = "";
+        item.options.forEach(function (optText, optIdx) {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "option-item";
+
+          let statusIcon = "";
+
+          if (showKey) {
+            btn.classList.add("locked");
+            if (optIdx === correctIdx) {
+              btn.classList.add("correct");
+              statusIcon = getCheckSvg();
+            } else if (selected === optIdx && selected !== correctIdx) {
+              btn.classList.add("wrong");
+              statusIcon = getCrossSvg();
+            }
+          } else if (selected === optIdx) {
+            btn.classList.add("selected");
+          }
+
+          btn.innerHTML = `
+            <span class="option-letter">${letters[optIdx]}</span>
+            <span class="option-label">${optText}</span>
+            <span class="option-status-icon">${statusIcon}</span>
+          `;
+
+          btn.addEventListener("click", function () {
+            if (isSubmitted) return;
+            userAnswers[currentIndex] = optIdx;
+            updateProgress();
+            renderQuestion();
+          });
+
+          elOptionsList.appendChild(btn);
+        });
+
+        if (!isSubmitted && (allAnswered || (isLastQuestion && selected !== null))) {
+          elFinishPromptText.textContent = allAnswered
+            ? `Seluruh ${questions.length} soal telah terjawab. Lanjut untuk melihat nilai akhir?`
+            : `Kamu sudah di soal terakhir (${answeredCount}/${questions.length} terjawab).`;
+          elFinishPrompt.classList.add("visible");
+        } else {
+          elFinishPrompt.classList.remove("visible");
+        }
+
+        if (showKey) {
+          elFormulaText.innerHTML = `Konsep Kunci: ${item.formula}`;
+          elExplanationSteps.innerHTML = `<strong>Kunci (${letters[correctIdx]}):</strong> ${item.steps}`;
+          elExplanationBox.classList.add("visible");
+        } else {
+          elExplanationBox.classList.remove("visible");
+        }
+
+        elBtnPrev.disabled = currentIndex === 0;
+
+        if (isLastQuestion) {
+          elBtnNext.disabled = false;
+          elBtnNext.classList.add("success");
+          elBtnNextLabel.textContent = "Lihat Nilai";
+        } else {
+          elBtnNext.disabled = false;
+          elBtnNext.classList.remove("success");
+          elBtnNextLabel.textContent = "Selanjutnya";
+        }
+
+        renderNavGrid();
+      }
+
+      elBtnPrev.addEventListener("click", function () {
+        if (currentIndex > 0) {
+          currentIndex--;
+          renderQuestion();
+        }
+      });
+
+      elBtnNext.addEventListener("click", function () {
+        if (currentIndex < questions.length - 1) {
+          currentIndex++;
+          renderQuestion();
+        } else {
+          showResultScreen();
+        }
+      });
+
+      elBtnCheckSingle.addEventListener("click", function () {
+        revealedQuestions[currentIndex] = !revealedQuestions[currentIndex];
+        renderQuestion();
+      });
+
+      elBtnToggleStudy.addEventListener("click", function () {
+        studyMode = !studyMode;
+        elBtnToggleStudy.classList.toggle("active", studyMode);
+        elStudyBtnLabel.textContent = studyMode ? "Pembahasan Aktif" : "Pembahasan";
+        if (elResultScreen.classList.contains("visible")) {
+          returnToQuizReview(currentIndex);
+        } else {
+          renderQuestion();
+        }
+      });
+
+      elBtnHeaderGrade.addEventListener("click", showResultScreen);
+      elBtnPromptSeeScore.addEventListener("click", showResultScreen);
+      elBtnDrawerSeeScore.addEventListener("click", showResultScreen);
+
+      elBtnReviewAnswers.addEventListener("click", function () { returnToQuizReview(0); });
+      elBtnResetFromResult.addEventListener("click", resetAll);
+      elBtnDrawerReset.addEventListener("click", resetAll);
+
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape") {
+          if (elWelcomePopup.classList.contains("open")) {
+            closeWelcomePopup();
+            return;
+          }
+          if (elSidebarDrawer.classList.contains("mobile-open")) {
+            elSidebarDrawer.classList.remove("mobile-open");
+            return;
+          }
+        }
+        if (elWelcomePopup.classList.contains("open") || elResultScreen.classList.contains("visible")) return;
+
+        if (e.key === "ArrowRight") {
+          if (currentIndex < questions.length - 1) {
+            currentIndex++;
+            renderQuestion();
+          } else {
+            showResultScreen();
+          }
+        } else if (e.key === "ArrowLeft" && currentIndex > 0) {
+          currentIndex--;
+          renderQuestion();
+        } else if (!isSubmitted && !e.ctrlKey && !e.metaKey && !e.altKey) {
+          const keyUpper = e.key.toUpperCase();
+          const optIdx = letters.indexOf(keyUpper);
+          if (optIdx !== -1) {
+            userAnswers[currentIndex] = optIdx;
+            updateProgress();
+            renderQuestion();
+          }
+        }
+      });
+
+      window.addEventListener("DOMContentLoaded", function () {
+        openWelcomePopup();
+      });
+
+      updateProgress();
+      renderQuestion();
+    })();
+  </script>
+</body>
+</html>
